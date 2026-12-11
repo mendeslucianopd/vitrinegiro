@@ -2,6 +2,10 @@ import { list, put, del } from '@vercel/blob';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { INICIAIS } from './_iniciais.js';
 
+/* Senha da área dos colaboradores. Para trocar, altere aqui e suba este arquivo de novo. */
+export const SENHA_EQUIPE = 'giro123';
+process.env.SENHA_EQUIPE = SENHA_EQUIPE;
+
 export const MAX_MB = 300;
 const PREFIXO = 'catalogo/';
 const GUARDAR_VERSOES = 3;
